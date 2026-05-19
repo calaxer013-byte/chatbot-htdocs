@@ -1,0 +1,144 @@
+.chatbot-btn {
+    position: fixed;
+    bottom: 95px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #0a192f;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 26px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    z-index: 9999;
+    transition: all 0.3s ease;
+}
+
+.chatbot-btn:hover {
+    transform: scale(1.08);
+}
+
+.chatbot-box {
+    position: fixed;
+    bottom: 165px;
+    right: 20px;
+    width: 360px;
+    max-width: 90%;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.18);
+    overflow: hidden;
+    display: none;
+    z-index: 9999;
+    animation: fadeInUp 0.3s ease;
+}
+
+.chatbot-header {
+    background: #0a192f;
+    color: white;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chatbot-header strong {
+    font-size: 15px;
+}
+
+.chatbot-header small {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.chatbot-header span {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.chatbot-messages {
+    height: 320px;
+    padding: 18px;
+    background: #f7f9fc;
+    overflow-y: auto;
+}
+
+.bot-message,
+.user-message {
+    padding: 12px 14px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    max-width: 85%;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.bot-message {
+    background: #edf2f7;
+    color: #222;
+}
+
+.user-message {
+    background: #d4af37;
+    color: white;
+    margin-left: auto;
+    text-align: right;
+}
+
+#chatForm {
+    display: flex;
+    border-top: 1px solid #eee;
+    background: white;
+}
+
+#chatForm input {
+    flex: 1;
+    border: none;
+    padding: 15px;
+    font-size: 14px;
+    outline: none;
+    margin: 0;
+}
+
+#chatForm button {
+    width: 60px;
+    border: none;
+    background: #0a192f;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 0;
+}
+
+#chatForm button:hover {
+    background: #13294b;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:768px) {
+    .chatbot-btn {
+        width: 55px;
+        height: 55px;
+        font-size: 22px;
+        bottom: 90px;
+    }
+
+    .chatbot-box {
+        width: 95%;
+        right: 2.5%;
+        bottom: 155px;
+    }
+}
